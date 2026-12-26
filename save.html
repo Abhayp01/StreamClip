@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>StreamClip • Save video</title>
+<link href="style.css" rel="stylesheet">
+<main><header><img src="48.png" width="38" alt="">StreamClip <small>FOR X</small></header>
+<section>
+<h1>Save a video</h1>
+<p>Choose a stream detected in your X tab. Autoplay can load several videos.</p>
+<label for="clip">Video</label><select id="clip"></select>
+<label for="quality">Quality</label><select id="quality"></select>
+<div id="note" role="status"></div><progress hidden max="1"></progress>
+<button id="go" disabled>Download MP4 with audio ↓</button>
+<button id="refresh">Refresh detected videos</button>
+<a id="again" hidden>Save MP4 again</a>
+</section>
+<footer>Processed on this device · Keep this tab open while downloading.</footer>
+</main><script type="module" src="save.js"></script></html>

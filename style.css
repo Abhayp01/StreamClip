@@ -1,0 +1,11 @@
+*{box-sizing:border-box}body{background:#eef4f6;color:#10283c;font:15px/1.5 system-ui;margin:0}
+main{width:min(92%,505px);margin:8vh auto}header{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:750;margin-bottom:22px}
+small{font-size:10px;letter-spacing:2px;color:#27685a;background:#c9f6e9;padding:4px 8px;border-radius:6px}
+section{background:white;border:1px solid #dce5ea;box-shadow:0 14px 42px #0925390d;border-radius:22px;padding:30px}
+h1{font-size:29px;letter-spacing:-1px;margin:0}p,footer,#note{color:#526777;font-size:14px}p{margin:6px 0 24px}
+label{display:block;font-weight:650;margin:16px 0 6px}
+select,button,progress{width:100%;font:inherit;border-radius:10px;padding:12px}
+select{border:1px solid #ccd9df;color:inherit;background:#f8fbfc}
+button{border:none;background:#10283c;color:#84f3ce;font-weight:650;cursor:pointer}button:disabled{opacity:.5;cursor:default}
+#refresh{background:white;color:#226c60;font-size:13px;margin-top:6px}
+#note{margin:20px 0}progress{padding:0;accent-color:#16856d;margin-bottom:18px}footer{text-align:center;margin-top:20px;font-size:12px}a{color:#126a59}
